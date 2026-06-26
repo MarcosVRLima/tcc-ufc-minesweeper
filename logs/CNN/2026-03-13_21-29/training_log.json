@@ -1,0 +1,32 @@
+{
+  "difficulty": "Médio",
+  "epochs": 60,
+  "games_per_epoch": 2000,
+  "batch_size": 512,
+  "lr_inicial": 0.0001,
+  "device": "cuda",
+  "timestamp": "2026-03-13_21-29",
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.36039,
+      "lr": 0.0001,
+      "elapsed": 42.5,
+      "best": true
+    },
+    {
+      "epoch": 2,
+      "loss": 0.356016,
+      "lr": 0.0001,
+      "elapsed": 131.0,
+      "best": true
+    },
+    {
+      "epoch": 3,
+      "loss": 0.355496,
+      "lr": 0.0001,
+      "elapsed": 135.9,
+      "best": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "difficulty": "Médio",
+  "epochs": 200,
+  "games_per_epoch": 3000,
+  "batch_size": 512,
+  "lr_inicial": 0.0003,
+  "device": "cuda",
+  "timestamp": "2026-03-13_23-38",
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.340643,
+      "lr": 0.0002999999926128397,
+      "elapsed": 98.7,
+      "best": true
+    },
+    {
+      "epoch": 2,
+      "loss": 0.313652,
+      "lr": 0.00029816429435275524,
+      "elapsed": 312.0,
+      "best": true
+    },
+    {
+      "epoch": 3,
+      "loss": 0.310063,
+      "lr": 0.00029271726434306383,
+      "elapsed": 307.4,
+      "best": true
+    },
+    {
+      "epoch": 4,
+      "loss": 0.304835,
+      "lr": 0.00028379289398547625,
+      "elapsed": 320.7,
+      "best": true
+    },
+    {
+      "epoch": 5,
+      "loss": 0.303486,
+      "lr": 0.00027161109313819345,
+      "elapsed": 335.0,
+      "best": true
+    },
+    {
+      "epoch": 6,
+      "loss": 0.306145,
+      "lr": 0.00025647155197088033,
+      "elapsed": 353.5,
+      "best": false
+    }
+  ]
+}

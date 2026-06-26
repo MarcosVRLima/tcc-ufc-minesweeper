@@ -1,0 +1,182 @@
+[
+    {
+        "timestamp": "2026-03-13_17-43-07",
+        "solver_method": "Supervisionado (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.8996,
+            "avg_accuracy": 0.901,
+            "avg_time_ms": 15.5656,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-13_17-44-53",
+        "solver_method": "Supervisionado (CNN)",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.7055,
+            "avg_accuracy": 0.8553,
+            "avg_time_ms": 60.0547,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-13_17-51-39",
+        "solver_method": "Supervisionado (CNN)",
+        "difficulty": "Difícil",
+        "grid_config": {
+            "rows": 16,
+            "cols": 30,
+            "mines": 99
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.1588,
+            "avg_accuracy": 0.5444,
+            "avg_time_ms": 178.179,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-13_23-23-31",
+        "solver_method": "Supervisionado (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.9149,
+            "avg_accuracy": 0.9044,
+            "avg_time_ms": 9.3843,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-13_23-25-21",
+        "solver_method": "Supervisionado (CNN)",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.7513,
+            "avg_accuracy": 0.8808,
+            "avg_time_ms": 57.5146,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-13_23-29-34",
+        "solver_method": "Supervisionado (CNN)",
+        "difficulty": "Difícil",
+        "grid_config": {
+            "rows": 16,
+            "cols": 30,
+            "mines": 99
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.2512,
+            "avg_accuracy": 0.6343,
+            "avg_time_ms": 214.4837,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-14_11-02-07",
+        "solver_method": "Supervisionado (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.9196,
+            "avg_accuracy": 0.912,
+            "avg_time_ms": 19.7141,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-14_11-06-14",
+        "solver_method": "Supervisionado (CNN)",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.7291,
+            "avg_accuracy": 0.8638,
+            "avg_time_ms": 72.2569,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-14_11-11-48",
+        "solver_method": "Supervisionado (CNN)",
+        "difficulty": "Difícil",
+        "grid_config": {
+            "rows": 16,
+            "cols": 30,
+            "mines": 99
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.1866,
+            "avg_accuracy": 0.5655,
+            "avg_time_ms": 215.2737,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-24_14-32-40",
+        "solver_method": "Supervisionado (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.9188,
+            "avg_accuracy": 0.9115,
+            "avg_time_ms": 21.7652,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    }
+]

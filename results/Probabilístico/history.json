@@ -1,0 +1,56 @@
+[
+    {
+        "timestamp": "2026-03-18_14-31-33",
+        "solver_method": "Probabilístico",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.8378,
+            "avg_accuracy": 0.8783,
+            "avg_time_ms": 8.987,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-18_14-33-27",
+        "solver_method": "Probabilístico",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.5308,
+            "avg_accuracy": 0.7352,
+            "avg_time_ms": 106.8477,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-18_14-38-10",
+        "solver_method": "Probabilístico",
+        "difficulty": "Difícil",
+        "grid_config": {
+            "rows": 16,
+            "cols": 30,
+            "mines": 99
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.0346,
+            "avg_accuracy": 0.3091,
+            "avg_time_ms": 291.2971,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    }
+]

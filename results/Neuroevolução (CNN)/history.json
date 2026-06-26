@@ -1,0 +1,308 @@
+[
+    {
+        "timestamp": "2026-03-12_00-23-39",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.8149,
+            "avg_accuracy": 0.8407,
+            "avg_time_ms": 3.7436,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-12_00-30-31",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.48,
+            "avg_accuracy": 0.7175,
+            "avg_time_ms": 26.8738,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-12_21-21-04",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.8082,
+            "avg_accuracy": 0.8328,
+            "avg_time_ms": 6.8582,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-12_21-22-11",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.4757,
+            "avg_accuracy": 0.7062,
+            "avg_time_ms": 45.557,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-12_21-24-08",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Difícil",
+        "grid_config": {
+            "rows": 16,
+            "cols": 30,
+            "mines": 99
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.0153,
+            "avg_accuracy": 0.2449,
+            "avg_time_ms": 85.3571,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-13_07-28-31",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.4767,
+            "avg_accuracy": 0.7075,
+            "avg_time_ms": 44.0561,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-13_07-34-57",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.8047,
+            "avg_accuracy": 0.8304,
+            "avg_time_ms": 6.377,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-13_11-05-50",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.8136,
+            "avg_accuracy": 0.8371,
+            "avg_time_ms": 6.3735,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-13_15-45-11",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.468,
+            "avg_accuracy": 0.7118,
+            "avg_time_ms": 46.7123,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-14_00-53-27",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.8127,
+            "avg_accuracy": 0.8372,
+            "avg_time_ms": 6.6229,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-14_00-54-26",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.4845,
+            "avg_accuracy": 0.7175,
+            "avg_time_ms": 44.8984,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-14_20-07-20",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.8095,
+            "avg_accuracy": 0.8358,
+            "avg_time_ms": 26.407,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-14_20-10-21",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.4779,
+            "avg_accuracy": 0.7097,
+            "avg_time_ms": 156.2657,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-14_20-15-54",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Difícil",
+        "grid_config": {
+            "rows": 16,
+            "cols": 30,
+            "mines": 99
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.0154,
+            "avg_accuracy": 0.243,
+            "avg_time_ms": 330.0916,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-17_02-01-20",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Fácil",
+        "grid_config": {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.8111,
+            "avg_accuracy": 0.8382,
+            "avg_time_ms": 25.7639,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-17_02-04-05",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Médio",
+        "grid_config": {
+            "rows": 16,
+            "cols": 16,
+            "mines": 40
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.466,
+            "avg_accuracy": 0.7027,
+            "avg_time_ms": 148.1345,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    },
+    {
+        "timestamp": "2026-03-17_02-10-08",
+        "solver_method": "Neuroevolução (CNN)",
+        "difficulty": "Difícil",
+        "grid_config": {
+            "rows": 16,
+            "cols": 30,
+            "mines": 99
+        },
+        "metrics": {
+            "total_runs": 10000,
+            "success_rate": 0.0169,
+            "avg_accuracy": 0.2481,
+            "avg_time_ms": 303.6604,
+            "max_accuracy": 1.0,
+            "min_accuracy": 0.0
+        }
+    }
+]

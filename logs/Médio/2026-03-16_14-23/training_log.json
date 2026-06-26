@@ -1,0 +1,973 @@
+{
+  "mode": "GA_melhorado",
+  "difficulty": "Médio",
+  "population": 60,
+  "games_per_eval": 300,
+  "genome_size": 60145,
+  "timestamp": "2026-03-16_14-23",
+  "generations": [
+    {
+      "gen": 1,
+      "best": 727.04,
+      "avg": 532.3,
+      "phase": "Exploração",
+      "elapsed": 82.5,
+      "record": true,
+      "stagnated": false
+    },
+    {
+      "gen": 2,
+      "best": 705.03,
+      "avg": 569.35,
+      "phase": "Exploração",
+      "elapsed": 92.9,
+      "record": true,
+      "stagnated": false
+    },
+    {
+      "gen": 3,
+      "best": 734.08,
+      "avg": 607.68,
+      "phase": "Exploração",
+      "elapsed": 97.3,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 4,
+      "best": 733.85,
+      "avg": 615.77,
+      "phase": "Exploração",
+      "elapsed": 100.3,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 5,
+      "best": 717.74,
+      "avg": 605.42,
+      "phase": "Exploração",
+      "elapsed": 98.3,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 6,
+      "best": 753.21,
+      "avg": 630.41,
+      "phase": "Exploração",
+      "elapsed": 101.6,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 7,
+      "best": 734.68,
+      "avg": 642.89,
+      "phase": "Exploração",
+      "elapsed": 107.0,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 8,
+      "best": 712.17,
+      "avg": 640.45,
+      "phase": "Exploração",
+      "elapsed": 103.5,
+      "record": true,
+      "stagnated": false
+    },
+    {
+      "gen": 9,
+      "best": 734.29,
+      "avg": 634.5,
+      "phase": "Exploração",
+      "elapsed": 106.5,
+      "record": true,
+      "stagnated": false
+    },
+    {
+      "gen": 10,
+      "best": 745.42,
+      "avg": 638.94,
+      "phase": "Exploração",
+      "elapsed": 105.3,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 11,
+      "best": 728.35,
+      "avg": 648.82,
+      "phase": "Exploração",
+      "elapsed": 107.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 12,
+      "best": 726.93,
+      "avg": 649.24,
+      "phase": "Exploração",
+      "elapsed": 107.1,
+      "record": true,
+      "stagnated": false
+    },
+    {
+      "gen": 13,
+      "best": 739.85,
+      "avg": 649.42,
+      "phase": "Exploração",
+      "elapsed": 108.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 14,
+      "best": 726.46,
+      "avg": 650.44,
+      "phase": "Exploração",
+      "elapsed": 107.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 15,
+      "best": 740.34,
+      "avg": 639.74,
+      "phase": "Exploração",
+      "elapsed": 106.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 16,
+      "best": 722.68,
+      "avg": 657.84,
+      "phase": "Exploração",
+      "elapsed": 109.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 17,
+      "best": 734.38,
+      "avg": 660.96,
+      "phase": "Exploração",
+      "elapsed": 109.0,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 18,
+      "best": 724.05,
+      "avg": 656.67,
+      "phase": "Exploração",
+      "elapsed": 113.9,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 19,
+      "best": 759.62,
+      "avg": 663.16,
+      "phase": "Exploração",
+      "elapsed": 110.4,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 20,
+      "best": 753.14,
+      "avg": 656.67,
+      "phase": "Exploração",
+      "elapsed": 110.1,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 21,
+      "best": 737.99,
+      "avg": 656.31,
+      "phase": "Exploração",
+      "elapsed": 117.6,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 22,
+      "best": 736.37,
+      "avg": 659.34,
+      "phase": "Exploração",
+      "elapsed": 132.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 23,
+      "best": 722.84,
+      "avg": 643.86,
+      "phase": "Exploração",
+      "elapsed": 125.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 24,
+      "best": 728.02,
+      "avg": 651.88,
+      "phase": "Exploração",
+      "elapsed": 125.6,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 25,
+      "best": 718.02,
+      "avg": 652.0,
+      "phase": "Exploração",
+      "elapsed": 115.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 26,
+      "best": 739.86,
+      "avg": 661.14,
+      "phase": "Exploração",
+      "elapsed": 118.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 27,
+      "best": 709.86,
+      "avg": 656.17,
+      "phase": "Exploração",
+      "elapsed": 119.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 28,
+      "best": 726.17,
+      "avg": 666.1,
+      "phase": "Exploração",
+      "elapsed": 117.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 29,
+      "best": 715.0,
+      "avg": 663.19,
+      "phase": "Exploração",
+      "elapsed": 119.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 30,
+      "best": 733.86,
+      "avg": 662.24,
+      "phase": "Exploração",
+      "elapsed": 118.0,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 31,
+      "best": 757.01,
+      "avg": 660.21,
+      "phase": "Exploração",
+      "elapsed": 116.6,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 32,
+      "best": 728.59,
+      "avg": 664.32,
+      "phase": "Exploração",
+      "elapsed": 118.0,
+      "record": true,
+      "stagnated": false
+    },
+    {
+      "gen": 33,
+      "best": 746.92,
+      "avg": 661.41,
+      "phase": "Exploração",
+      "elapsed": 118.4,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 34,
+      "best": 749.28,
+      "avg": 658.65,
+      "phase": "Exploração",
+      "elapsed": 116.0,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 35,
+      "best": 713.62,
+      "avg": 654.8,
+      "phase": "Exploração",
+      "elapsed": 117.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 36,
+      "best": 754.66,
+      "avg": 668.27,
+      "phase": "Exploração",
+      "elapsed": 118.8,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 37,
+      "best": 757.88,
+      "avg": 657.77,
+      "phase": "Exploração",
+      "elapsed": 117.3,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 38,
+      "best": 743.52,
+      "avg": 664.74,
+      "phase": "Exploração",
+      "elapsed": 118.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 39,
+      "best": 734.95,
+      "avg": 659.51,
+      "phase": "Exploração",
+      "elapsed": 118.1,
+      "record": false,
+      "stagnated": true
+    },
+    {
+      "gen": 40,
+      "best": 713.57,
+      "avg": 636.49,
+      "phase": "Exploração",
+      "elapsed": 107.3,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 41,
+      "best": 719.31,
+      "avg": 658.2,
+      "phase": "Exploração",
+      "elapsed": 121.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 42,
+      "best": 732.73,
+      "avg": 658.63,
+      "phase": "Exploração",
+      "elapsed": 119.3,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 43,
+      "best": 737.74,
+      "avg": 665.45,
+      "phase": "Exploração",
+      "elapsed": 118.8,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 44,
+      "best": 725.16,
+      "avg": 662.42,
+      "phase": "Exploração",
+      "elapsed": 118.8,
+      "record": true,
+      "stagnated": false
+    },
+    {
+      "gen": 45,
+      "best": 728.48,
+      "avg": 662.86,
+      "phase": "Exploração",
+      "elapsed": 119.8,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 46,
+      "best": 717.98,
+      "avg": 659.05,
+      "phase": "Exploração",
+      "elapsed": 120.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 47,
+      "best": 722.84,
+      "avg": 664.8,
+      "phase": "Exploração",
+      "elapsed": 119.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 48,
+      "best": 730.94,
+      "avg": 660.07,
+      "phase": "Exploração",
+      "elapsed": 118.6,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 49,
+      "best": 723.22,
+      "avg": 653.86,
+      "phase": "Exploração",
+      "elapsed": 118.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 50,
+      "best": 730.1,
+      "avg": 659.46,
+      "phase": "Exploração",
+      "elapsed": 117.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 51,
+      "best": 741.34,
+      "avg": 661.44,
+      "phase": "Exploração",
+      "elapsed": 115.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 52,
+      "best": 739.7,
+      "avg": 661.78,
+      "phase": "Exploração",
+      "elapsed": 117.1,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 53,
+      "best": 736.88,
+      "avg": 662.7,
+      "phase": "Exploração",
+      "elapsed": 117.9,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 54,
+      "best": 727.83,
+      "avg": 660.94,
+      "phase": "Exploração",
+      "elapsed": 119.3,
+      "record": true,
+      "stagnated": false
+    },
+    {
+      "gen": 55,
+      "best": 731.05,
+      "avg": 668.37,
+      "phase": "Exploração",
+      "elapsed": 118.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 56,
+      "best": 736.72,
+      "avg": 654.47,
+      "phase": "Exploração",
+      "elapsed": 116.9,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 57,
+      "best": 725.94,
+      "avg": 657.05,
+      "phase": "Exploração",
+      "elapsed": 117.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 58,
+      "best": 735.51,
+      "avg": 667.9,
+      "phase": "Exploração",
+      "elapsed": 118.1,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 59,
+      "best": 764.78,
+      "avg": 660.24,
+      "phase": "Exploração",
+      "elapsed": 117.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 60,
+      "best": 726.52,
+      "avg": 660.62,
+      "phase": "Convergência",
+      "elapsed": 118.4,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 61,
+      "best": 729.64,
+      "avg": 660.4,
+      "phase": "Convergência",
+      "elapsed": 117.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 62,
+      "best": 764.66,
+      "avg": 661.86,
+      "phase": "Convergência",
+      "elapsed": 116.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 63,
+      "best": 740.52,
+      "avg": 661.2,
+      "phase": "Convergência",
+      "elapsed": 116.3,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 64,
+      "best": 731.78,
+      "avg": 656.79,
+      "phase": "Convergência",
+      "elapsed": 117.4,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 65,
+      "best": 745.98,
+      "avg": 665.91,
+      "phase": "Convergência",
+      "elapsed": 118.0,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 66,
+      "best": 727.0,
+      "avg": 660.36,
+      "phase": "Convergência",
+      "elapsed": 117.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 67,
+      "best": 740.96,
+      "avg": 662.04,
+      "phase": "Convergência",
+      "elapsed": 117.0,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 68,
+      "best": 731.62,
+      "avg": 666.37,
+      "phase": "Convergência",
+      "elapsed": 117.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 69,
+      "best": 744.76,
+      "avg": 668.77,
+      "phase": "Convergência",
+      "elapsed": 117.8,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 70,
+      "best": 724.12,
+      "avg": 662.17,
+      "phase": "Convergência",
+      "elapsed": 117.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 71,
+      "best": 739.71,
+      "avg": 665.36,
+      "phase": "Convergência",
+      "elapsed": 119.0,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 72,
+      "best": 733.58,
+      "avg": 656.05,
+      "phase": "Convergência",
+      "elapsed": 118.1,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 73,
+      "best": 745.52,
+      "avg": 665.79,
+      "phase": "Convergência",
+      "elapsed": 117.4,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 74,
+      "best": 707.9,
+      "avg": 657.18,
+      "phase": "Convergência",
+      "elapsed": 117.8,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 75,
+      "best": 732.73,
+      "avg": 664.24,
+      "phase": "Convergência",
+      "elapsed": 116.6,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 76,
+      "best": 717.94,
+      "avg": 658.4,
+      "phase": "Convergência",
+      "elapsed": 117.6,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 77,
+      "best": 737.34,
+      "avg": 660.34,
+      "phase": "Convergência",
+      "elapsed": 116.1,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 78,
+      "best": 726.76,
+      "avg": 663.9,
+      "phase": "Convergência",
+      "elapsed": 118.9,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 79,
+      "best": 749.12,
+      "avg": 659.21,
+      "phase": "Convergência",
+      "elapsed": 118.6,
+      "record": false,
+      "stagnated": true
+    },
+    {
+      "gen": 80,
+      "best": 726.8,
+      "avg": 637.07,
+      "phase": "Convergência",
+      "elapsed": 107.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 81,
+      "best": 762.83,
+      "avg": 657.31,
+      "phase": "Convergência",
+      "elapsed": 117.9,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 82,
+      "best": 714.0,
+      "avg": 653.12,
+      "phase": "Convergência",
+      "elapsed": 116.8,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 83,
+      "best": 762.14,
+      "avg": 664.46,
+      "phase": "Convergência",
+      "elapsed": 116.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 84,
+      "best": 718.45,
+      "avg": 664.3,
+      "phase": "Convergência",
+      "elapsed": 117.0,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 85,
+      "best": 720.63,
+      "avg": 656.88,
+      "phase": "Convergência",
+      "elapsed": 116.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 86,
+      "best": 721.58,
+      "avg": 658.35,
+      "phase": "Convergência",
+      "elapsed": 117.3,
+      "record": true,
+      "stagnated": false
+    },
+    {
+      "gen": 87,
+      "best": 746.92,
+      "avg": 664.02,
+      "phase": "Convergência",
+      "elapsed": 118.8,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 88,
+      "best": 735.74,
+      "avg": 662.58,
+      "phase": "Convergência",
+      "elapsed": 116.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 89,
+      "best": 746.81,
+      "avg": 661.56,
+      "phase": "Convergência",
+      "elapsed": 116.8,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 90,
+      "best": 738.2,
+      "avg": 670.65,
+      "phase": "Convergência",
+      "elapsed": 117.1,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 91,
+      "best": 734.65,
+      "avg": 658.23,
+      "phase": "Convergência",
+      "elapsed": 117.1,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 92,
+      "best": 720.87,
+      "avg": 660.86,
+      "phase": "Convergência",
+      "elapsed": 117.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 93,
+      "best": 737.53,
+      "avg": 659.27,
+      "phase": "Convergência",
+      "elapsed": 117.4,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 94,
+      "best": 732.16,
+      "avg": 660.28,
+      "phase": "Convergência",
+      "elapsed": 118.2,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 95,
+      "best": 729.55,
+      "avg": 662.01,
+      "phase": "Convergência",
+      "elapsed": 118.7,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 96,
+      "best": 723.83,
+      "avg": 659.02,
+      "phase": "Convergência",
+      "elapsed": 116.9,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 97,
+      "best": 767.28,
+      "avg": 658.75,
+      "phase": "Convergência",
+      "elapsed": 117.6,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 98,
+      "best": 731.7,
+      "avg": 658.63,
+      "phase": "Convergência",
+      "elapsed": 117.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 99,
+      "best": 747.76,
+      "avg": 657.7,
+      "phase": "Convergência",
+      "elapsed": 116.3,
+      "record": false,
+      "stagnated": true
+    },
+    {
+      "gen": 100,
+      "best": 712.37,
+      "avg": 635.45,
+      "phase": "Convergência",
+      "elapsed": 107.6,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 101,
+      "best": 716.86,
+      "avg": 653.23,
+      "phase": "Convergência",
+      "elapsed": 114.5,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 102,
+      "best": 718.98,
+      "avg": 659.24,
+      "phase": "Convergência",
+      "elapsed": 117.8,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 103,
+      "best": 742.12,
+      "avg": 664.31,
+      "phase": "Convergência",
+      "elapsed": 117.4,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 104,
+      "best": 750.62,
+      "avg": 659.66,
+      "phase": "Convergência",
+      "elapsed": 117.1,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 105,
+      "best": 726.02,
+      "avg": 669.03,
+      "phase": "Convergência",
+      "elapsed": 116.6,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 106,
+      "best": 740.3,
+      "avg": 659.55,
+      "phase": "Convergência",
+      "elapsed": 117.9,
+      "record": false,
+      "stagnated": false
+    },
+    {
+      "gen": 107,
+      "best": 723.6,
+      "avg": 656.69,
+      "phase": "Convergência",
+      "elapsed": 117.6,
+      "record": false,
+      "stagnated": false
+    }
+  ]
+}
